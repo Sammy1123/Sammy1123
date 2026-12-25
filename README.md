@@ -123,6 +123,3 @@ I enjoy experimenting with new technologies, solving technical challenges, and c
 - **GitHub:** [Sammy1123](https://github.com/Sammy1123)
 
 Thanks for visiting my profile! 👋
-- **Email:** YOUR_EMAIL
-
-Thanks for visiting my profile! 👋
